@@ -1,0 +1,8 @@
+### simple endpoint
+GET http://localhost:8080/
+
+### greeting with variable
+GET http://localhost:8080/greet/world
+
+### slow operation (500ms)
+GET http://localhost:8080/slow
